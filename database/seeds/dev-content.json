@@ -1,0 +1,552 @@
+{
+  "version": 3,
+  "jobs": [
+    {
+      "id": 1,
+      "title": "Senior Frontend Engineer",
+      "location": "Bengaluru, India",
+      "type": "Full-time",
+      "team": "Technology",
+      "description": "Shape elegant, performant interfaces used by teams around the world.",
+      "fullDescription": "As a Senior Frontend Engineer at Astron, you will own the look, feel and performance of products trusted by teams around the world. This is a hands-on role for an engineer who cares deeply about craft: writing accessible, type-safe components, tuning rendering performance down to the millisecond, and building design systems that let every team move faster without sacrificing quality. You will sit at the intersection of design and engineering — translating complex product requirements into clean, maintainable interfaces while mentoring mid-level engineers through code reviews and pairing sessions. Day to day, you will architect feature work in React and TypeScript, drive adoption of shared standards, partner with UX researchers to validate flows, and collaborate with backend teams to design resilient API contracts. We are looking for someone who has shipped large-scale production applications, who sweats the details of responsive and accessible design, and who enjoys raising the engineering bar for the whole team.",
+      "salary": "₹18–28 LPA + performance bonus",
+      "experience": "4–7 years",
+      "experienceLevel": "3–6 years",
+      "qualifications": [
+        "BE / BTech",
+        "MCA",
+        "BSc Computer Science"
+      ],
+      "workMode": "Hybrid",
+      "status": "Published",
+      "postedAt": "25 Aug 2026",
+      "skills": [
+        "React",
+        "TypeScript",
+        "CSS",
+        "Accessibility"
+      ],
+      "responsibilities": [
+        "Build accessible, high-performance product interfaces.",
+        "Partner with design and backend teams from discovery through delivery.",
+        "Raise engineering quality through reviews, testing and shared standards."
+      ],
+      "requirements": [
+        "Strong React, TypeScript and modern CSS experience.",
+        "A thoughtful approach to performance and responsive design.",
+        "Clear communication in a collaborative product team."
+      ],
+      "benefits": [
+        "Health insurance for you and your family",
+        "Learning budget and dedicated growth time",
+        "Flexible work hours and hybrid setup"
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Product Designer",
+      "location": "Remote · India",
+      "type": "Full-time",
+      "team": "Experience",
+      "description": "Turn complex workflows into simple, beautiful product experiences.",
+      "fullDescription": "As a Product Designer at Astron, you will shape how customers experience our products end to end — from the first spark of an idea to the final polished screen. You will work in a remote-first, highly collaborative environment where design is a first-class discipline: your research, flows, prototypes and design systems directly influence what we build and how we ship it. This role suits a designer who loves both thinking and making — someone comfortable running discovery sessions with customers, synthesising insight into clear product journeys, and then obsessing over the craft of typography, spacing and interaction detail until the experience feels effortless. You will partner daily with product managers and engineers, validate concepts with lightweight prototypes, and maintain a design system that keeps every surface consistent as we scale. Strong storytelling matters here: you will explain the reasoning behind your decisions with research and evidence, and help the whole organisation build better product instincts.",
+      "salary": "₹14–22 LPA + annual bonus",
+      "experience": "3–6 years",
+      "experienceLevel": "3–6 years",
+      "qualifications": [
+        "BDes",
+        "MDes",
+        "BE / BTech"
+      ],
+      "workMode": "Remote",
+      "status": "Published",
+      "postedAt": "22 Aug 2026",
+      "skills": [
+        "Figma",
+        "Research",
+        "Prototyping",
+        "Design systems"
+      ],
+      "responsibilities": [
+        "Translate customer insight into clear product journeys.",
+        "Create and validate flows, prototypes and polished interface systems.",
+        "Work closely with product and engineering to ship meaningful improvements."
+      ],
+      "requirements": [
+        "A portfolio that shows strong product-thinking and craft.",
+        "Experience with Figma and end-to-end product design.",
+        "Confidence explaining decisions with research and evidence."
+      ],
+      "benefits": [
+        "Remote-first work within India",
+        "Home-office setup support",
+        "Wellness and learning allowance"
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Business Development Lead",
+      "location": "Mumbai, Astron-Up",
+      "type": "Full-time",
+      "team": "Growth",
+      "description": "Build meaningful partnerships and open new markets for Astron.",
+      "fullDescription": "As a Business Development Lead at Astron, you will be the face of the company to prospective partners and enterprise clients — opening new markets, shaping commercial strategy and building relationships that last. This is a senior, high-ownership role: you will own the opportunity pipeline from first discovery call to signed agreement, craft tailored value propositions for complex client needs, and bring real market intelligence back into our product and pricing decisions. You will work directly with founders and delivery leads to scope engagements, negotiate commercials, and ensure every partnership starts with clear expectations. We are looking for someone with proven B2B business development or consulting experience, strong commercial judgement, and a consultative, relationship-led selling style rather than a transactional one. Success in this role looks like a healthy pipeline of qualified opportunities, long-term partnerships that renew and expand, and a growing reputation for Astron in new markets.",
+      "salary": "₹16–25 LPA + variable pay",
+      "experience": "5–8 years",
+      "experienceLevel": "5+ years",
+      "qualifications": [
+        "MBA",
+        "PGDM",
+        "BBA"
+      ],
+      "workMode": "Hybrid",
+      "status": "Draft",
+      "postedAt": "18 Aug 2026",
+      "skills": [
+        "Partnerships",
+        "Strategy",
+        "Negotiation",
+        "CRM"
+      ],
+      "responsibilities": [
+        "Develop strategic relationships with prospective partners.",
+        "Own the opportunity pipeline from discovery to close.",
+        "Bring market insight back to shape our growth strategy."
+      ],
+      "requirements": [
+        "Proven B2B business-development or consulting experience.",
+        "Strong commercial judgement and presentation skills.",
+        "A relationship-led, proactive working style."
+      ],
+      "benefits": [
+        "Competitive variable compensation",
+        "Travel support for client meetings",
+        "Leadership coaching and growth plans"
+      ]
+    },
+    {
+      "id": 4,
+      "title": "QA Automation Engineer",
+      "location": "Bengaluru, India",
+      "type": "Full-time",
+      "team": "Technology",
+      "description": "Create the automation foundations that help every release feel reliable and ready.",
+      "fullDescription": "As a QA Automation Engineer at Astron, you will build the safety net that lets every team release with confidence. You will design and maintain reliable UI and API test automation, embed quality checks directly into CI/CD pipelines, and work shoulder-to-shoulder with feature engineers to catch defects before they reach customers. This role goes far beyond writing test scripts — you will influence how features are specified, champion testability during design reviews, and build tooling that makes regression detection fast and flake-free. You will investigate failures with a curious, root-cause mindset, track quality metrics that actually matter, and continuously evolve our automation stack as the product grows. We are looking for a practical, detail-oriented engineer with hands-on experience in Playwright, Cypress or Selenium, working knowledge of API testing and modern CI/CD practices, and a genuine passion for product quality. If you believe quality is a team sport and love building systems that make it everyone’s habit, this role is for you.",
+      "salary": "₹10–16 LPA + performance bonus",
+      "experience": "2–4 years",
+      "experienceLevel": "1–3 years",
+      "qualifications": [
+        "BE / BTech",
+        "MCA",
+        "BSc Computer Science"
+      ],
+      "workMode": "Hybrid",
+      "status": "Published",
+      "postedAt": "12 Aug 2026",
+      "skills": [
+        "Playwright",
+        "API testing",
+        "CI/CD",
+        "JavaScript"
+      ],
+      "responsibilities": [
+        "Design and maintain reliable UI and API test automation.",
+        "Embed quality checks into CI/CD pipelines and release routines.",
+        "Work with engineers to investigate defects and prevent regressions."
+      ],
+      "requirements": [
+        "Hands-on experience with Playwright, Cypress or Selenium.",
+        "Working knowledge of API testing and CI/CD practices.",
+        "A practical, detail-oriented approach to product quality."
+      ],
+      "benefits": [
+        "Health insurance for you and your family",
+        "Learning budget and certification support",
+        "Flexible work hours and hybrid setup"
+      ]
+    },
+    {
+      "id": 5,
+      "title": "Graduate Software Engineer",
+      "location": "Chennai, India",
+      "type": "Full-time",
+      "team": "Technology",
+      "description": "Start your engineering career with a team that values curiosity, craft and mentorship.",
+      "fullDescription": "As a Graduate Software Engineer at Astron, you will begin your engineering career on a team built around learning: structured mentorship, paired delivery and real ownership from your very first sprint. You will start by shipping meaningful product features with your squad — writing clean code, writing tests, and learning how professional software is designed, reviewed and released. Over your first year you will rotate through guided technical projects, receive regular feedback from senior engineers, and gradually take on larger pieces of the product. We don’t expect you to know everything; we expect curiosity, humility and a genuine eagerness to learn. Day to day you will pair with experienced engineers, participate in code reviews, join design discussions, and build the strong fundamentals that will carry your career forward. If you have a relevant degree or equivalent project experience and want a place where mentorship is a priority rather than an afterthought, we would love to meet you.",
+      "salary": "₹5–8 LPA",
+      "experience": "0–1 years",
+      "experienceLevel": "Fresher",
+      "qualifications": [
+        "BE / BTech",
+        "BCA",
+        "MCA"
+      ],
+      "workMode": "Hybrid",
+      "status": "Published",
+      "postedAt": "26 Aug 2026",
+      "skills": [
+        "JavaScript",
+        "Problem solving",
+        "Git"
+      ],
+      "responsibilities": [
+        "Learn through paired delivery and guided technical projects.",
+        "Build dependable product features with your engineering team."
+      ],
+      "requirements": [
+        "A relevant degree or equivalent project experience.",
+        "Strong fundamentals and an eagerness to learn."
+      ],
+      "benefits": [
+        "Structured graduate mentorship",
+        "Learning budget",
+        "Health insurance"
+      ]
+    },
+    {
+      "id": 6,
+      "title": "Finance Analyst",
+      "location": "Mumbai, India",
+      "type": "Full-time",
+      "team": "Finance",
+      "description": "Turn financial data into clear decisions for an ambitious, growing company.",
+      "fullDescription": "As a Finance Analyst at Astron, you will be a trusted partner to leadership — turning raw financial data into clear, decision-ready insight. You will support planning, budgeting and reporting cycles, build reliable financial models that guide hiring and investment decisions, and help business teams understand the commercial impact of the choices they make. This role offers rare breadth for its level: you will touch monthly close, variance analysis, forecasting, unit economics and board-level reporting, all while the company scales quickly. We are looking for someone with a CA, CMA or MBA Finance qualification who combines strong analytical and spreadsheet craft with genuine business curiosity — someone who asks why the numbers look the way they do, not just what they are. Clear communication matters as much as accuracy: you will present findings to non-finance stakeholders and help the whole company make sharper, faster decisions.",
+      "salary": "₹8–13 LPA",
+      "experience": "1–3 years",
+      "experienceLevel": "1–3 years",
+      "qualifications": [
+        "CA",
+        "CMA",
+        "MBA Finance"
+      ],
+      "workMode": "Hybrid",
+      "status": "Published",
+      "postedAt": "24 Aug 2026",
+      "skills": [
+        "Financial modelling",
+        "Excel",
+        "Analysis"
+      ],
+      "responsibilities": [
+        "Support planning, reporting and commercial analysis.",
+        "Build reliable financial models for leadership decisions."
+      ],
+      "requirements": [
+        "CA, CMA or MBA Finance qualification.",
+        "Strong analytical and spreadsheet skills."
+      ],
+      "benefits": [
+        "Certification support",
+        "Health insurance",
+        "Flexible work hours"
+      ]
+    },
+    {
+      "id": 7,
+      "title": "Cybersecurity Analyst",
+      "location": "Pune, India",
+      "type": "Full-time",
+      "team": "Security",
+      "description": "Help protect Astron systems, customers and teams through practical security operations.",
+      "fullDescription": "As a Cybersecurity Analyst at Astron, you will be on the front line of protecting our systems, customers and people. Working in security operations, you will monitor security signals across our infrastructure, investigate incidents with a calm and methodical approach, and continuously improve detection and response playbooks alongside engineering and IT teams. This is a hands-on role: you will tune SIEM detections, run incident response exercises, perform vulnerability triage, and translate emerging threats into concrete hardening actions. You will also play a key role in building security culture — writing clear guidance for engineers, reviewing new systems for risk before they launch, and making secure behaviour the easy path. We are looking for someone with security operations or incident-response experience and a relevant certification; more than that, we want a curious defender who stays current with the threat landscape and communicates findings clearly to both technical and non-technical audiences.",
+      "salary": "₹9–15 LPA",
+      "experience": "2–4 years",
+      "experienceLevel": "1–3 years",
+      "qualifications": [
+        "CEH",
+        "CISSP",
+        "BE / BTech"
+      ],
+      "workMode": "Hybrid",
+      "status": "Published",
+      "postedAt": "20 Aug 2026",
+      "skills": [
+        "SIEM",
+        "Incident response",
+        "Security monitoring"
+      ],
+      "responsibilities": [
+        "Monitor security signals and investigate incidents.",
+        "Improve controls with engineering and IT teams."
+      ],
+      "requirements": [
+        "Security operations or incident-response experience.",
+        "Relevant security certification is valued."
+      ],
+      "benefits": [
+        "Certification support",
+        "Learning budget",
+        "Health insurance"
+      ]
+    }
+  ],
+  "applications": [
+    {
+      "id": 101,
+      "candidateName": "Anika Shah",
+      "email": "anika.shah@example.com",
+      "phone": "+91 98765 24018",
+      "jobTitle": "Senior Frontend Engineer",
+      "jobId": 1,
+      "appliedOn": "2026-08-19",
+      "status": "New",
+      "resumeFile": "Anika-Shah-Resume.pdf",
+      "note": "Excited by Astron’s product-first engineering culture and the opportunity to work on thoughtful, accessible interfaces.",
+      "city": "Bengaluru",
+      "country": "India",
+      "education": "BE / BTech",
+      "educationSub": "CS",
+      "workStyle": "Collaborative team player",
+      "interest": "Product-first engineering culture.",
+      "whyFit": "Six years of accessible interface work.",
+      "atsScore": 82,
+      "atsVerdict": "Strong match — relevant skills and clear structure.",
+      "certifications": [],
+      "reference": "ASTRON-APP-0101"
+    },
+    {
+      "id": 102,
+      "candidateName": "Rohan Mehta",
+      "email": "rohan.mehta@example.com",
+      "phone": "+91 99881 31604",
+      "jobTitle": "Product Designer",
+      "jobId": 2,
+      "appliedOn": "2026-08-18",
+      "status": "Review",
+      "resumeFile": "Rohan-Mehta-Portfolio.pdf",
+      "note": "A product designer with six years of experience across research, interaction design and design systems.",
+      "city": "Mumbai",
+      "country": "India",
+      "education": "MDes",
+      "educationSub": "Interaction Design",
+      "workStyle": "Independent thinker",
+      "interest": "Design systems at scale.",
+      "whyFit": "End-to-end product design background.",
+      "atsScore": 74,
+      "atsVerdict": "Good match — portfolio-led profile.",
+      "certifications": [],
+      "reference": "ASTRON-APP-0102"
+    },
+    {
+      "id": 103,
+      "candidateName": "Meera Nair",
+      "email": "meera.nair@example.com",
+      "phone": "+91 98220 14862",
+      "jobTitle": "Business Development Lead",
+      "jobId": 3,
+      "appliedOn": "2026-08-16",
+      "status": "Shortlisted",
+      "resumeFile": "Meera-Nair-CV.pdf",
+      "note": "Interested in helping Astron build trusted strategic partnerships in new markets.",
+      "city": "Mumbai",
+      "country": "India",
+      "education": "MBA",
+      "educationSub": "Strategy",
+      "workStyle": "Hybrid — both styles",
+      "interest": "New-market partnerships.",
+      "whyFit": "Consulting-to-BD track record.",
+      "atsScore": 69,
+      "atsVerdict": "Good match — commercial experience evident.",
+      "certifications": [],
+      "reference": "ASTRON-APP-0103"
+    },
+    {
+      "id": 104,
+      "candidateName": "Vikram Rao",
+      "email": "vikram.rao@example.com",
+      "phone": "+91 99001 77291",
+      "jobTitle": "QA Automation Engineer",
+      "jobId": 4,
+      "appliedOn": "2026-08-15",
+      "status": "Rejected",
+      "resumeFile": "Vikram-Rao-Resume.pdf",
+      "note": "Automation engineer focused on resilient test suites and dependable release practices.",
+      "city": "Pune",
+      "country": "India",
+      "education": "BE / BTech",
+      "educationSub": "IT",
+      "workStyle": "Independent thinker",
+      "interest": "Reliable release pipelines.",
+      "whyFit": "Playwright and CI/CD depth.",
+      "atsScore": 55,
+      "atsVerdict": "Partial match — some required skills missing.",
+      "certifications": [
+        "ISTQB Foundation"
+      ],
+      "reference": "ASTRON-APP-0104"
+    }
+  ],
+  "messages": [
+    {
+      "id": 201,
+      "name": "Priya Menon",
+      "email": "priya@northstar.io",
+      "phone": "+91 98450 21319",
+      "subject": "Digital transformation partnership",
+      "message": "We are exploring a customer-operations transformation programme and would like to understand how Astron could support our team.",
+      "receivedOn": "2026-08-20",
+      "status": "Unread",
+      "source": "contact",
+      "company": "Northstar Labs"
+    },
+    {
+      "id": 202,
+      "name": "Arjun Kapoor",
+      "email": "arjun@heliosgroup.in",
+      "phone": "+91 98912 44590",
+      "subject": "Workshop enquiry",
+      "message": "Could you share availability and an outline for a design-for-impact workshop for our leadership group?",
+      "receivedOn": "2026-08-19",
+      "status": "Unread",
+      "source": "contact",
+      "company": "Helios Group"
+    },
+    {
+      "id": 203,
+      "name": "Nisha Thomas",
+      "email": "nisha@brightlane.co",
+      "phone": "+91 99456 77105",
+      "subject": "Managed delivery services",
+      "message": "We are looking for a long-term delivery partner for a cloud modernisation initiative. Please let us know the best next step.",
+      "receivedOn": "2026-08-17",
+      "status": "Read",
+      "source": "inquiry",
+      "company": "Brightlane Co"
+    }
+  ],
+  "activities": [
+    {
+      "id": 301,
+      "title": "Future of Work Summit",
+      "description": "A practical conversation about building adaptable teams, operating models and technology foundations.",
+      "date": "2026-09-10",
+      "location": "Bengaluru",
+      "imageName": "future-of-work.jpg",
+      "status": "Upcoming",
+      "category": "Events"
+    },
+    {
+      "id": 302,
+      "title": "Design for Impact Workshop",
+      "description": "A collaborative workshop for turning customer insight into focused, testable opportunities.",
+      "date": "2026-09-22",
+      "location": "Mumbai",
+      "imageName": "design-for-impact.jpg",
+      "status": "Upcoming",
+      "category": "Workshops"
+    },
+    {
+      "id": 303,
+      "title": "Astron Community Day",
+      "description": "A day for sharing ideas, learning with peers and celebrating the people behind the work.",
+      "date": "2026-10-04",
+      "location": "Bengaluru",
+      "imageName": "community-day.jpg",
+      "status": "Upcoming",
+      "category": "Team Activities"
+    },
+    {
+      "id": 304,
+      "title": "Prototype to Product Lab",
+      "description": "Build, test and iterate on real ideas with mentors and industry experts over one focused week.",
+      "date": "2026-11-14",
+      "location": "Bengaluru",
+      "imageName": "prototype-lab.jpg",
+      "status": "Upcoming",
+      "category": "Workshops"
+    },
+    {
+      "id": 305,
+      "title": "Urban Green Day",
+      "description": "Our team planted native saplings and restored a community green space alongside local residents.",
+      "date": "2026-04-18",
+      "location": "Bengaluru",
+      "imageName": "urban-green.jpg",
+      "status": "Completed",
+      "category": "CSR Activities"
+    },
+    {
+      "id": 306,
+      "title": "Five Years of Astron",
+      "description": "A night to recognise the people, partnerships and progress that brought us here.",
+      "date": "2026-07-02",
+      "location": "Bengaluru",
+      "imageName": "five-years.jpg",
+      "status": "Completed",
+      "category": "Company Celebrations"
+    }
+  ],
+  "users": [
+    {
+      "id": 1,
+      "username": "Administrator",
+      "email": "admin@gmail.com",
+      "passwordHash": "fnv1$2a359a4c04955122",
+      "role": "admin",
+      "status": "Active",
+      "joinedOn": "2026-01-05"
+    }
+  ],
+  "subscribers": [],
+  "settings": {
+    "counters": [
+      {
+        "value": "120+",
+        "label": "Projects delivered"
+      },
+      {
+        "value": "60+",
+        "label": "Clients partnered"
+      },
+      {
+        "value": "12",
+        "label": "Years building"
+      },
+      {
+        "value": "45+",
+        "label": "Specialists"
+      }
+    ],
+    "contactDetails": [
+      {
+        "label": "Office address",
+        "value": "Astron HQ — Bengaluru, India"
+      },
+      {
+        "label": "Email",
+        "value": "hello@astron.io"
+      },
+      {
+        "label": "Phone",
+        "value": "+91 80 4719 0000"
+      },
+      {
+        "label": "Working hours",
+        "value": "Mon – Fri, 9 AM – 6 PM IST"
+      }
+    ],
+    "contactTopics": [
+      "Sales inquiry",
+      "Partnership",
+      "Existing customer support",
+      "Billing",
+      "Privacy or legal",
+      "Other"
+    ],
+    "contactMeta": {
+      "email": "hello@astron.io",
+      "phone": "+91 80 4719 0000",
+      "hours": "Mon – Fri, 9 AM – 6 PM IST",
+      "address": "Astron HQ — Bengaluru, India"
+    },
+    "availability": "Currently booking new engagements"
+  },
+  "log": [
+    {
+      "id": 1,
+      "at": "2026-09-29T09:00:00.000Z",
+      "actor": "system",
+      "action": "Database initialised with seed content"
+    }
+  ]
+}
