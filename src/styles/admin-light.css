@@ -1,0 +1,35 @@
+/* AstronUp admin — light workspace layer (loaded last).
+   Navy sidebar + white/ice content, peacock actions, subtle motion only. */
+.ax-admin { --adm-surface: #ffffff; --adm-surface-2: #ffffff; --adm-line: rgba(7,29,54,.09); --adm-blue: #1786B4; --adm-blue-soft: #4FB3DA; background: #F3F8FB !important; color: #071D36; }
+body:has(.ax-admin) { background: #F3F8FB; }
+.ax-admin main .MuiCard-root, .ax-admin .adm-panel { border-radius: 16px !important; box-shadow: 0 1px 2px rgba(7,29,54,.04), 0 8px 24px rgba(7,29,54,.05) !important; background: #fff; }
+
+.ax-admin .adm-stat-card { background: #fff !important; border: 1px solid rgba(7,29,54,.08) !important; border-radius: 16px; cursor: pointer; transition: transform .3s cubic-bezier(.22,1,.36,1), box-shadow .3s, border-color .25s !important; }
+.ax-admin .adm-stat-card::before { background: linear-gradient(90deg, var(--adm-accent, #1786B4), rgba(79,179,218,.25) 70%, transparent) !important; }
+.ax-admin .adm-stat-card::after { background: radial-gradient(420px 140px at 18% 0%, rgba(79,179,218,.12), transparent 60%) !important; }
+.ax-admin .adm-stat-card:hover, .ax-admin .adm-stat-card:focus-visible { transform: translateY(-3px); border-color: rgba(23,134,180,.35) !important; box-shadow: 0 16px 36px rgba(7,29,54,.09) !important; outline: none; }
+.ax-admin .adm-stat-card:focus-visible { box-shadow: 0 0 0 3px rgba(23,134,180,.35) !important; }
+.ax-admin .adm-stat-card:hover .adm-stat-value { color: inherit; }
+
+.ax-admin .adm-bar-track { background: #E1F2FA; }
+.ax-admin .adm-row:hover { background-color: #F3F9FC; border-color: rgba(23,134,180,.22); box-shadow: 0 10px 26px rgba(7,29,54,.07); transform: translateX(3px); }
+.ax-admin .adm-empty { background: #fff; border-color: rgba(15,94,131,.25) !important; }
+.ax-admin .adm-chip { font-weight: 700; }
+.ax-admin .adm-nav-badge { animation: none; }
+
+/* motion: content fades in per route (300–500ms) */
+.ax-admin-main { animation: axAdminIn .42s cubic-bezier(.22,1,.36,1) both; }
+@keyframes axAdminIn { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+
+.ax-side-item { transition: background-color .2s, color .2s, box-shadow .2s !important; }
+.ax-side-item:focus-visible { outline: 2px solid #4FB3DA; outline-offset: -2px; }
+.ax-skip-link { position: absolute; left: 12px; top: -48px; z-index: 100; padding: 8px 14px; border-radius: 10px; background: #071D36; color: #fff; font-weight: 600; text-decoration: none; transition: top .15s; }
+.ax-skip-link:focus { top: 12px; }
+
+/* select in pagination */
+.ax-admin select { background: #fff !important; color: #071D36 !important; border: 1px solid rgba(7,29,54,.16) !important; border-radius: 8px; }
+
+@media (prefers-reduced-motion: reduce) { .ax-admin-main { animation: none; } }
+
+/* Sign-in screen stays on navy: restore light ink there (body ink is navy now) */
+.auth-title, .auth-form-card, .auth-shell { color: #E1F2FA; }

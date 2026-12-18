@@ -1,0 +1,125 @@
+/* AstronUp Studio — shared visual layer. No routes, data, or API overrides. */
+:root {
+  --ease: cubic-bezier(.22,.8,.28,1);
+  --ease-silber: cubic-bezier(.22,.8,.28,1);
+  --ease-out-quart: cubic-bezier(.22,.8,.28,1);
+  --studio-surface: #0b4664;
+  --studio-accent: #4fb3da;
+  --studio-border: rgba(152,213,238,.19);
+}
+body { font-family: 'DM Sans', system-ui, sans-serif; }
+.display-hero, .display-title { font-family: 'DM Sans', system-ui, sans-serif; font-weight: 700 !important; text-transform: none; letter-spacing: -.045em; line-height: 1.12; }
+.label-kicker { color: #4fb3da; font-size: 11px; letter-spacing: .13em; gap: 9px; font-weight: 700; }
+.label-kicker::before { width: 7px; height: 7px; border-radius: 50%; background: #4fb3da; }
+.astron-ui .MuiContainer-root { max-width: 1500px !important; margin-inline: auto; }
+.site-header { background: rgba(7,47,66,.94) !important; border-bottom: 1px solid var(--studio-border) !important; box-shadow: 0 8px 30px rgba(2,16,24,.12) !important; }
+.topnav { gap: 3px; }
+.nav-plain { border-radius: 9px; padding: 10px 12px; font-size: 13px; font-weight: 650; transition: background .22s,color .22s; }
+.nav-plain::after { display: none; }
+.nav-plain.active, .nav-plain:hover { background: rgba(79,179,218,.11); color: #e1f2fa; }
+.pill-btn { border-radius: 10px; font-size: 13px; font-weight: 650; }
+.pill-btn.primary, .astron-ui .career-primary, .newsletter-form button { color: #fff !important; background: #1786b4 !important; }
+.pill-btn.primary:hover, .newsletter-form button:hover { background: #2793bf !important; }
+.studio-hero { background: radial-gradient(ellipse at 77% 42%, #264959 0%, transparent 48%), linear-gradient(135deg,#072f42,#072f42 65%) !important; }
+.studio-hero::before { opacity: .12; }
+.studio-hero .display-hero { max-width: 850px; }
+.studio-hero .mask-line { padding-bottom: .055em; }
+.studio-hero .stat-block { padding-left: 12px; border-left: 2px solid rgba(79,179,218,.32); }
+/* Self-contained hero composition: no canvas, network asset or pointer tracking. */
+.studio-visual { width: 100%; height: 100%; max-width: 490px; position: relative; isolation: isolate; }
+.studio-visual-grid { position: absolute; inset: 3% 1%; border-radius: 30px; background-image: linear-gradient(rgba(79,179,218,.075) 1px,transparent 1px),linear-gradient(90deg,rgba(79,179,218,.075) 1px,transparent 1px); background-size: 32px 32px; mask-image: radial-gradient(ellipse,black 25%,transparent 76%); }
+.studio-visual-glow { position: absolute; inset: 12%; background: radial-gradient(ellipse,rgba(23,134,180,.24),transparent 68%); }
+.studio-panel { background: linear-gradient(145deg,#213e4c,#0a3c55); border: 1px solid rgba(79,179,218,.23); box-shadow: 0 18px 50px rgba(7,47,66,.34); border-radius: 18px; }
+.studio-main-panel { position: absolute; top: 13%; left: 6%; right: 8%; padding: 16px; animation: studio-enter .65s .1s both var(--ease); }
+.studio-panel-head, .studio-panel-footer { display: flex; justify-content: space-between; align-items: center; gap: 10px; font-size: 10px; font-weight: 700; letter-spacing: .08em; color: #98d5ee; }
+.studio-panel-footer { padding-top: 13px; letter-spacing: .02em; }
+.studio-window-dots { display: flex; gap: 5px; }
+.studio-window-dots i { width: 6px; height: 6px; border-radius: 50%; background: #7f9dab; }
+.studio-window-dots i:first-child { background: #4FB3DA; }
+.studio-art { aspect-ratio: 1.52; overflow: hidden; margin-top: 14px; background: radial-gradient(ellipse at 46% 44%,#355f72,#0a3c55 70%); border: 1px solid rgba(79,179,218,.13); border-radius: 12px; position: relative; display: grid; place-items: center; }
+.studio-ribbon { width: 100%; height: 100%; position: absolute; inset: 0; animation: studio-ribbon-drift 9s ease-in-out infinite alternate; }
+.studio-art-mark { position: relative; display: grid; place-items: center; width: 83px; height: 83px; border-radius: 24px; background: rgba(7,47,66,.84); border: 1px solid rgba(79,179,218,.28); box-shadow: 0 16px 36px rgba(2,16,24,.28); }
+.studio-mini { position: absolute; display: flex; align-items: center; gap: 11px; padding: 12px 15px; min-width: 158px; border-radius: 13px; animation: studio-enter .65s both var(--ease); }
+.studio-mini-one { left: 0; top: 1%; animation-delay: .25s; }
+.studio-mini-two { right: 0; top: 47%; animation-delay: .4s; }
+.studio-mini-three { left: 13%; bottom: 0; animation-delay: .55s; }
+.studio-mini-icon, .studio-card-icon { width: 38px; height: 38px; border-radius: 11px; background: rgba(79,179,218,.12); color: #4fb3da; display: grid; place-items: center; flex: none; }
+.studio-mini small, .studio-mini strong { display: block; }
+.studio-mini small { font-size: 9px; color: #4fb3da; letter-spacing: .09em; font-weight: 700; }
+.studio-mini strong { font-size: 12px; color: #e1f2fa; margin-top: 3px; font-weight: 700; }
+@keyframes studio-enter { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: none; } }
+@keyframes studio-ribbon-drift { from { transform: scale(1.02) translateX(-2%); } to { transform: scale(1.13) translateX(2%); } }
+/* Cards, proof, service lists, media, contact forms */
+.capability-card, .silber-card, .testimonial-card, .svc-card { border-radius: 18px !important; background: linear-gradient(145deg,#0a3c55,#0a3c55); border-color: var(--studio-border); box-shadow: 0 10px 28px rgba(2,16,24,.12); }
+.capability-card { padding: 27px; }
+.studio-card-top { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 24px; }
+.capability-card .cc-index { margin: 0; letter-spacing: .1em; }
+.capability-card .cc-title { font-size: 19px; font-weight: 700; text-transform: none; letter-spacing: -.02em; }
+.capability-card .cc-copy { color: #98d5ee; font-size: 14px; line-height: 1.75; }
+.capability-card:hover, .silber-card:hover, .career-shell .career-role-card:hover, .adm-stat-card:hover { transform: translateY(-3px); border-color: rgba(79,179,218,.42); box-shadow: 0 16px 35px rgba(2,16,24,.22); }
+.silber-card::before { display: none; }
+.img-reveal-card { border-radius: 16px; border: 1px solid var(--studio-border); }
+.img-reveal-card .ir-overlay { opacity: 1; background: linear-gradient(180deg,transparent 30%,rgba(7,47,66,.93) 100%); }
+.img-reveal-card .ir-content { opacity: 1; transform: none; }
+.img-reveal-card .ir-title { text-transform: none; font-size: 17px; }
+.img-reveal-card:hover img { transform: scale(1.035); filter: brightness(.85); }
+.stats-bar { padding: 34px 0; background: #0a3c55; }
+.stat-number { font-weight: 750; letter-spacing: -.045em; }
+.marquee-track { animation-duration: 75s; }
+.marquee-item { letter-spacing: .11em; }
+.diagonal-section::before, .diagonal-section::after { opacity: .15; pointer-events: none; }
+.btn-sweep, .btn-sweep:hover { border-radius: 11px !important; text-transform: none !important; letter-spacing: .015em !important; }
+.btn-sweep::after { display: none; }
+.btn-sweep:hover .MuiButton-endIcon { transform: translateX(3px); }
+.inquiry-form input, .inquiry-form textarea, .newsletter-form input, .newsletter-form button { border-radius: 10px; }
+.page-tab { border-radius: 10px; }
+/* Careers and portal surfaces: preserve existing interactive classes. */
+.career-shell .career-role-card, .career-shell .career-search-panel, .career-shell .career-application-card, .career-shell .detail-cell, .career-shell .career-empty, .fit-panel, .mission-card, .mission-results, .tilt-card, .day-media, .career-shell .career-editorial { border-radius: 17px !important; }
+.career-shell .career-primary, .career-shell .career-outline { border-radius: 10px !important; text-transform: none !important; letter-spacing: .015em !important; }
+.career-shell .career-label { letter-spacing: .12em; }
+.auth-form-card { max-width: 460px; }
+.auth-form-card .MuiOutlinedInput-root { border-radius: 11px; }
+.auth-headline span { letter-spacing: -.04em; text-transform: none; }
+.auth-title { letter-spacing: -.035em; text-transform: none; }
+.admin-shell .MuiCard-root, .adm-panel { border-radius: 16px !important; box-shadow: 0 8px 26px rgba(2,16,24,.15); }
+.adm-sidebar { border-right-color: var(--studio-border) !important; }
+.adm-nav-item { border-radius: 10px; }
+.adm-nav-item:hover { transform: none; }
+.adm-nav-item:hover .MuiSvgIcon-root { transform: none; }
+.adm-row:hover { transform: none; }
+.adm-row:focus-within .adm-row-actions { opacity: 1; transform: none; }
+.adm-badge-pulse, .adm-nav-badge, .adm-bar-shine::after { animation: none !important; }
+/* Short, consistent entrances, smaller movement and no text jitter. */
+.reveal-section, .reveal-item, .reveal-dir, .career-reveal, .stagger-grid > * { transition-duration: .48s; transition-timing-function: var(--ease); }
+.reveal-section:not(.is-visible), .reveal-item:not(.is-visible), .reveal-up:not(.is-visible), .career-reveal:not(.is-visible), .stagger-grid:not(.is-visible) > * { transform: translateY(15px); filter: none; }
+.reveal-left:not(.is-visible) { transform: translateX(-14px); }
+.reveal-right:not(.is-visible) { transform: translateX(14px); }
+.reveal-scale:not(.is-visible), .image-block-reveal:not(.is-visible) { transform: scale(.985); }
+.reveal-blur:not(.is-visible) { transform: translateY(10px); filter: none; }
+.title-clip { transition-duration: .48s; }
+.page-enter { animation-duration: .32s; }
+.fade-up-load, .mask-line > span, .adm-page, .adm-stagger > *, .adm-rows > *, .auth-form-card > *, .auth-form-stack > * { animation-duration: .48s; }
+.loader-curtain { transition: transform .48s var(--ease); }
+.loader-brand, .loader-name, .loader-rule, .loader-loading { animation-duration: .32s; animation-delay: 0s; }
+.loader-name { letter-spacing: .13em; }
+.loader-rule { background: #4fb3da; }
+:focus-visible { outline: 2px solid #4fb3da; outline-offset: 4px; }
+@media (max-width: 1200px) { .topnav .nav-plain { padding: 9px 7px; font-size: 12px; } }
+@media (max-width: 599px) {
+  .studio-main-panel { top: 15%; left: 4%; right: 4%; padding: 12px; }
+  .studio-mini { min-width: 0; padding: 8px 10px; gap: 8px; }
+  .studio-mini-icon { width: 32px; height: 32px; }
+  .studio-mini strong { font-size: 11px; }
+  .studio-mini-one { top: 2%; }
+  .studio-mini-two { top: 62%; }
+  .studio-mini-three { bottom: 1%; left: 4%; }
+  .capability-card { padding: 22px; }
+  .project-grid { grid-template-columns: minmax(0,1fr); }
+}
+@media (hover: none) { .adm-row .adm-row-actions { opacity: 1; transform: none; } }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; scroll-behavior: auto !important; }
+  .reveal-section, .reveal-item, .reveal-dir, .career-reveal, .title-clip, .image-block-reveal, .stagger-grid > *, .fade-up-load, .mask-line > span, .adm-stagger > *, .adm-rows > *, .auth-form-card > *, .auth-form-stack > *, .studio-panel { opacity: 1 !important; transform: none !important; filter: none !important; clip-path: none !important; }
+  .marquee-track { animation: none !important; flex-wrap: wrap; width: auto; }
+  .studio-ribbon { animation: none !important; }
+}
