@@ -1,0 +1,45 @@
+npm notice run astron-company-portal@1.0.0 npx
+npm notice run playwright test --reporter=line
+[WebServer] npm notice run astron-company-portal@1.0.0 npx
+
+[WebServer] npm notice run vite preview --port 4174 --strictPort
+
+
+Running 35 tests using 1 worker
+
+[1/35] [desktop-edge] › e2e\admin.spec.ts:8:1 › admin sign-in screen renders with readable title
+[2/35] [desktop-edge] › e2e\admin.spec.ts:16:1 › admin API refuses an email that is not on the allow-list
+[3/35] [desktop-edge] › e2e\admin.spec.ts:23:1 › admin UI shows the error for a refused sign-in
+[4/35] [desktop-edge] › e2e\admin.spec.ts:33:3 › admin API blocks /api/admin/applications without a session
+[5/35] [desktop-edge] › e2e\admin.spec.ts:33:3 › admin API blocks /api/admin/messages without a session
+[6/35] [desktop-edge] › e2e\admin.spec.ts:33:3 › admin API blocks /api/admin/employees without a session
+[7/35] [desktop-edge] › e2e\admin.spec.ts:33:3 › admin API blocks /api/admin/users without a session
+[8/35] [desktop-edge] › e2e\admin.spec.ts:33:3 › admin API blocks /api/admin/log without a session
+[9/35] [desktop-edge] › e2e\intro.spec.ts:19:3 › Orbit of Intelligence intro › plays scenes in order on the home page, hands off to the nav logo, then unlocks the page
+[10/35] [desktop-edge] › e2e\intro.spec.ts:43:3 › Orbit of Intelligence intro › Skip intro ends it quickly
+[11/35] [desktop-edge] › e2e\intro.spec.ts:58:3 › Orbit of Intelligence intro › Escape key skips the intro
+[12/35] [desktop-edge] › e2e\intro.spec.ts:65:3 › Orbit of Intelligence intro › does not play with reduced motion or on interior pages
+[13/35] [desktop-edge] › e2e\intro.spec.ts:80:3 › Orbit of Intelligence intro › uses no hand assets
+[14/35] [desktop-edge] › e2e\site.spec.ts:9:1 › brand: original logo renders without CSS filters in header and footer
+[15/35] [desktop-edge] › e2e\site.spec.ts:22:1 › home page has no console errors
+[16/35] [desktop-edge] › e2e\site.spec.ts:36:3 › navigation: /about renders, sets its title and starts at the top
+[17/35] [desktop-edge] › e2e\site.spec.ts:36:3 › navigation: /services renders, sets its title and starts at the top
+[18/35] [desktop-edge] › e2e\site.spec.ts:36:3 › navigation: /activities renders, sets its title and starts at the top
+[19/35] [desktop-edge] › e2e\site.spec.ts:36:3 › navigation: /careers renders, sets its title and starts at the top
+[20/35] [desktop-edge] › e2e\site.spec.ts:36:3 › navigation: /contact renders, sets its title and starts at the top
+[21/35] [desktop-edge] › e2e\site.spec.ts:49:1 › module transition curtain appears between modules
+[22/35] [desktop-edge] › e2e\site.spec.ts:56:1 › unknown route shows the custom 404 page
+[23/35] [desktop-edge] › e2e\site.spec.ts:62:1 › Intelligence Engine: five nodes, keyboard focus updates the hologram
+[24/35] [desktop-edge] › e2e\site.spec.ts:73:1 › globe renders (WebGL with Bengaluru label on GPU devices, CSS fallback otherwise)
+[25/35] [desktop-edge] › e2e\site.spec.ts:84:1 › no orange accents on primary buttons
+[26/35] [desktop-edge] › e2e\site.spec.ts:91:1 › careers jobs list loads from the API
+[27/35] [desktop-edge] › e2e\site.spec.ts:98:1 › keyboard: skip-free tab order reaches the main nav
+[28/35] [mobile-edge] › e2e\mobile.spec.ts:6:3 › mobile: / has no horizontal overflow
+[29/35] [mobile-edge] › e2e\mobile.spec.ts:6:3 › mobile: /about has no horizontal overflow
+[30/35] [mobile-edge] › e2e\mobile.spec.ts:6:3 › mobile: /services has no horizontal overflow
+[31/35] [mobile-edge] › e2e\mobile.spec.ts:6:3 › mobile: /activities has no horizontal overflow
+[32/35] [mobile-edge] › e2e\mobile.spec.ts:6:3 › mobile: /careers has no horizontal overflow
+[33/35] [mobile-edge] › e2e\mobile.spec.ts:6:3 › mobile: /contact has no horizontal overflow
+[34/35] [mobile-edge] › e2e\mobile.spec.ts:14:1 › mobile: burger opens and closes the navigation drawer
+[35/35] [mobile-edge] › e2e\mobile.spec.ts:23:1 › mobile: intro plays with the reduced panel set
+  35 passed (3.8m)
